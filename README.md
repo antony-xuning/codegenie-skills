@@ -1,6 +1,6 @@
-# CodeGenie Skills（基于 ECC 适配）
+# ECDC — Everything CodeGenie Code
 
-适用于 **DevEco CodeGenie**（华为 DevEco Studio AI 编程助手）的技能集合。基于 [ECC (Ergonomic Coding Convention)](https://github.com/affaan-m/ECC) v2.0.0-rc.1 适配而来。
+适用于 **DevEco CodeGenie**（华为 DevEco Studio AI 编程助手）的技能集合。ECDC（Everything CodeGenie Code）基于 [ECC (Ergonomic Coding Convention)](https://github.com/affaan-m/ECC) v2.0.0-rc.1 适配而来，提供 68 个覆盖多语言、多框架的开发技能。
 
 ## 概述
 
